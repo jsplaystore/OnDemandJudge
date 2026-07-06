@@ -50,9 +50,3 @@ Winner is determined by overall score and detailed reasoning.
 2. Open `index.html` in a browser
 3. Replace `YOUR_GROQ_API_KEY_HERE` with your actual Groq API key (line 1128)
 4. Set up Firebase project and add your config if needed
-
-**Note**: The API key is currently hardcoded for simplicity. For production, consider using environment variables or a backend proxy.
-
-## License
-
-MIT
